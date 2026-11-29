@@ -4,6 +4,7 @@ A small Python project used to practise cloning, committing, pushing,
 and synchronizing a GitHub repository on CentOS 7.
 
 ## Features
+ - Prints the project version.
 
 - Stores a small set of demo scores.
 - Calculates count, average, highest score, and lowest score.

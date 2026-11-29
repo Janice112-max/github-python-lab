@@ -11,6 +11,7 @@ def main():
     stats = calculate_statistics(DEFAULT_SCORES)
 
     print("Student Score Statistics")
+    print("Version: 1.1")
     print("Scores:", ", ".join(str(score) for score in DEFAULT_SCORES))
     print("Count: {count}".format(**stats))
     print("Average: {average:.2f}".format(**stats))
